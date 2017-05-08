@@ -1,5 +1,6 @@
-#常用方法
-启动服务器
+#常用方法 
+ 
+启动服务器  
 ##app.listen(ISocketConnectInitParm)
 ```javascript
     const cq = require('node-coolq')
@@ -8,9 +9,9 @@
 ```
 默认监听coolq的socket插件的11235并开放本机的27788端口
 ISocketConnectInitParm
-| 参数名  | 参数类型 |  默认值  |
-| ------------- | ------------- |
-| serverPort  | number  | |
-| serverPort  | number  | |
-| serverPort  | number  | |
-| serverPort  | number  | |
+
+| 参数名 | 参数类型 |  默认值  |   备注  |
+| ------------- | ------------- | ------- | ------ |
+| serverPort  | number  |  11235|  服务器(coolq)端口  |
+| clientPort  | number  | 27788  |  本插件监听端口  |
+| serverHost  | string  | "127.0.0.1" | 服务器(coolq)监听host  |
