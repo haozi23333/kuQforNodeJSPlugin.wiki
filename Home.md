@@ -1,1 +1,7 @@
-Welcome to the kuQforNodeJSPlugin wiki!
+欢迎来到wiki!
+
+_(:зゝ∠)_  
+
+
+欢迎大家贡献中间件！！！！！！！！！  
+右边是基础教程！！！！！
