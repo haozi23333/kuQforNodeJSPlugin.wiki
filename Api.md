@@ -17,7 +17,7 @@ ISocketConnectInitParm
 | serverHost  | string  | "127.0.0.1" | 服务器(coolq)监听host  |
 
 ## app.use(AsyncFunction)  
-将给定的function 当做中间件加载到应用中， 必须是一个Promise函数或者AsyncFunction。详见[中间件] 
+将给定的function 当做中间件加载到应用中， 必须是一个Promise函数或者AsyncFunction。详见[中间件](https://github.com/haozi23333/kuQforNodeJSPlugin/wiki/%E4%B8%AD%E9%97%B4%E4%BB%B6)  
 ## async app.send(msg)
 发送原始信息到coolq, 此函数会返回promise  
 
